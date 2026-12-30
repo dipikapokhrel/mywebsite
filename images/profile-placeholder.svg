@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" role="img" aria-label="Portrait placeholder for Dipika Pokhrel">
+  <rect width="480" height="560" fill="#FDECEF"/>
+  <rect x="24" y="24" width="432" height="512" rx="10" fill="#FFF9FA" stroke="#F2CCD5" stroke-width="1.5"/>
+  <!-- Minimalist soft line portrait silhouette -->
+  <circle cx="240" cy="216" r="68" fill="#F9DDE3"/>
+  <path d="M126 446c8-78 54-126 114-126s106 48 114 126" fill="#F9DDE3"/>
+  <text x="240" y="226" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="500" fill="#8F354C" letter-spacing="1">DP</text>
+  <line x1="184" y1="478" x2="296" y2="478" stroke="#E9BCC7" stroke-width="1.2"/>
+  <text x="240" y="504" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#7C6D72">Replace with profile.jpg</text>
+</svg>

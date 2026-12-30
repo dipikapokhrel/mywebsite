@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Dipika Pokhrel.">
+  <title>Contact | Dipika Pokhrel</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Dipika Pokhrel<span class="brand-dot" aria-hidden="true">.</span></a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro">
+      <div class="container">
+        <span class="kicker">Contact</span>
+        <h1 class="page-title">Get in <span class="serif-italic">touch</span></h1>
+        <p class="page-subtitle">
+          Write to me about projects, coursework collaborations, or internship opportunities.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact information and form">
+      <div class="container contact-grid">
+        <aside class="contact-details reveal">
+          <h2>Details</h2>
+          <p>Update the placeholder location and profile links with your own.</p>
+
+          <ul class="contact-info-list">
+            <li class="contact-info-item">
+              <span class="contact-info-label">Email</span>
+              <a class="contact-info-value" href="mailto:deepikapokhrel62@gmail.com">deepikapokhrel62@gmail.com</a>
+            </li>
+            <li class="contact-info-item">
+              <span class="contact-info-label">College</span>
+              <span class="contact-info-value">Gomendra Multiple College, BCA 5th semester</span>
+            </li>
+            <li class="contact-info-item">
+              <span class="contact-info-label">Location</span>
+              <span class="contact-info-value">[City, Country]</span>
+            </li>
+          </ul>
+
+          <ul class="social-links" aria-label="Social profiles">
+            <li><a class="social-link" href="#" title="Add your GitHub URL">GitHub</a></li>
+            <li><a class="social-link" href="#" title="Add your LinkedIn URL">LinkedIn</a></li>
+          </ul>
+        </aside>
+
+        <div class="contact-form-wrap reveal">
+          <h2>Send a message</h2>
+          <p>All fields are required.</p>
+
+          <!--
+            This static form validates input in the browser only.
+            To send real emails, add a backend endpoint or service such as Formspree
+            and update js/contact.js accordingly.
+          -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label" for="name">
+                  Full name<span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required
+                  aria-describedby="name-error"
+                >
+                <span class="form-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">
+                  Email<span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                >
+                <span class="form-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="subject">
+                Subject<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                class="form-input"
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What is this about?"
+                required
+                aria-describedby="subject-error"
+              >
+              <span class="form-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">
+                Message<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                class="form-textarea"
+                id="message"
+                name="message"
+                placeholder="Write your message here"
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+            <div class="btn-group">
+              <button class="btn btn-primary" type="submit">Validate &amp; Preview</button>
+              <button class="btn btn-outline" type="reset">Clear</button>
+            </div>
+
+            <p class="form-note">
+              No backend or email service is connected yet. Submitting checks the fields without sending an email.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="index.html">Dipika Pokhrel<span class="brand-dot" aria-hidden="true">.</span></a>
+          <p class="footer-meta">BCA 5th Semester, Gomendra Multiple College</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Dipika Pokhrel</p>
+        <p>HTML, CSS, and Vanilla JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

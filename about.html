@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Dipika Pokhrel: BCA 5th semester student at Gomendra Multiple College.">
+  <title>About | Dipika Pokhrel</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Dipika Pokhrel<span class="brand-dot" aria-hidden="true">.</span></a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro">
+      <div class="container">
+        <span class="kicker">About</span>
+        <h1 class="page-title">About <span class="serif-italic">me</span></h1>
+        <p class="page-subtitle">
+          I am a BCA 5th semester student at Gomendra Multiple College learning web development and interface design.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-heading">
+      <div class="container about-grid">
+        <figure class="about-portrait reveal">
+          <!-- Replace with "images/profile.jpg" when ready -->
+          <img
+            src="images/profile-placeholder.svg"
+            alt="Portrait placeholder for Dipika Pokhrel"
+            width="480"
+            height="560"
+            loading="lazy"
+          >
+        </figure>
+
+        <div class="reveal">
+          <h2 class="section-title" id="intro-heading">Dipika Pokhrel</h2>
+          <div class="about-bio">
+            <p>
+              I study Bachelor of Computer Applications (BCA) at Gomendra Multiple College and am currently in my 5th semester.
+            </p>
+            <p>
+              <em>[Write two or three sentences in your own words: what made you choose BCA, which subjects you like best, and what kind of projects you want to build next.]</em>
+            </p>
+          </div>
+
+          <dl class="facts-list">
+            <div class="fact-row">
+              <dt class="fact-label">Name</dt>
+              <dd class="fact-value">Dipika Pokhrel</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Program</dt>
+              <dd class="fact-value">BCA, 5th semester</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">College</dt>
+              <dd class="fact-value">Gomendra Multiple College</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Location</dt>
+              <dd class="fact-value">[City, Country]</dd>
+            </div>
+          </dl>
+
+          <div class="cv-row">
+            <!-- Place your PDF at assets/cv/dipika-pokhrel-cv.pdf to activate download -->
+            <a class="btn btn-primary" href="assets/cv/dipika-pokhrel-cv.pdf" download data-cv-link>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download CV</span>
+            </a>
+            <span class="cv-hint">File path: <code>assets/cv/dipika-pokhrel-cv.pdf</code></span>
+          </div>
+          <p class="form-status form-status--info" id="cv-status" role="status" aria-live="polite" style="margin-top: 1rem;"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ruled" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="education-heading">Education</h2>
+        </div>
+
+        <ul class="edu-list">
+          <li class="edu-item reveal">
+            <span class="edu-period">5th semester, ongoing</span>
+            <div>
+              <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+              <p class="edu-place">Gomendra Multiple College</p>
+              <p class="edu-note">
+                Coursework in web development, C#, SQL, and database concepts.
+                <em>[Add your start year, expected graduation year, or favorite subjects.]</em>
+              </p>
+            </div>
+          </li>
+
+          <li class="edu-item reveal">
+            <span class="edu-period">[Start year to end year]</span>
+            <div>
+              <h3 class="edu-degree">[Previous qualification / +2]</h3>
+              <p class="edu-place">[School or college name]</p>
+              <p class="edu-note">
+                <em>[Optional: add your stream or notes about your studies.]</em>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="goals-heading" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="sr-only" id="goals-heading">Background and goals</h2>
+        <div class="grid grid-2">
+          <article class="notes-panel reveal">
+            <h3>How I started with tech</h3>
+            <p>
+              <em>[Add a short note about your first coding class, first website, or what kept you curious about software.]</em>
+            </p>
+          </article>
+
+          <article class="notes-panel notes-panel--plain reveal">
+            <h3>What I want to work on next</h3>
+            <p>
+              <em>[Write down your goal: frontend development, internships, UI design in Figma, or full-stack web apps with C# and SQL.]</em>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="index.html">Dipika Pokhrel<span class="brand-dot" aria-hidden="true">.</span></a>
+          <p class="footer-meta">BCA 5th Semester, Gomendra Multiple College</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Dipika Pokhrel</p>
+        <p>HTML, CSS, and Vanilla JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

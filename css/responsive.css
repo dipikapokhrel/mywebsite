@@ -1,0 +1,220 @@
+/* ==========================================================================
+   Responsive Breakpoints & Motion Preferences
+   ========================================================================== */
+
+/* Tablet (768px – 1023px) */
+@media (max-width: 1023px) {
+  .container {
+    padding-inline: var(--space-6);
+  }
+
+  .hero {
+    padding-block: var(--space-12) var(--space-16);
+  }
+
+  .hero-grid {
+    gap: var(--space-10);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .index-link {
+    grid-template-columns: 44px minmax(0, 180px) minmax(0, 1fr) 24px;
+    gap: var(--space-4);
+  }
+
+  .skill-row {
+    grid-template-columns: 44px 150px minmax(0, 1fr);
+  }
+
+  .skill-row .tag {
+    display: none;
+  }
+
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-10);
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 767px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .page-intro {
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-8);
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background-color: var(--bg-page);
+    border-bottom: 1px solid var(--border-hairline);
+    padding: var(--space-4) var(--space-5) var(--space-6);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity var(--transition-base),
+      visibility var(--transition-base),
+      transform var(--transition-base);
+  }
+
+  .site-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+  }
+
+  .nav-link {
+    min-height: 44px;
+    padding: 0.6rem 0.75rem;
+    font-size: var(--text-base);
+    border-radius: var(--radius-md);
+  }
+
+  .nav-link.active {
+    background-color: var(--bg-blush);
+    color: var(--accent-rose);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .hero {
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .hero-visual {
+    order: -1;
+    justify-content: flex-start;
+  }
+
+  .portrait-frame {
+    max-width: 240px;
+  }
+
+  .index-link {
+    grid-template-columns: 38px minmax(0, 1fr) 22px;
+    gap: var(--space-3);
+    padding-block: var(--space-6);
+  }
+
+  .index-desc {
+    grid-column: 2 / -1;
+  }
+
+  .grid-2,
+  .grid-3,
+  .about-grid,
+  .form-row-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-portrait {
+    max-width: 260px;
+  }
+
+  .edu-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+
+  .skill-row {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: var(--space-3) var(--space-4);
+  }
+
+  .skill-desc {
+    grid-column: 2;
+  }
+
+  .contact-details,
+  .notes-panel {
+    padding: var(--space-6);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .back-to-top {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+}
+
+/* Small Mobile (< 480px) */
+@media (max-width: 479px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .hero-actions .btn,
+  .cv-row .btn {
+    width: 100%;
+  }
+
+  .fact-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+/* Respect user motion sensitivity */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-ready .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
